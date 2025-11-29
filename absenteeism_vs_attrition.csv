@@ -1,0 +1,4 @@
+absenteeism_level,total_employees,attrition_count,attrition_percentage
+High Absenteeism,413,68.0,16.46
+Low Absenteeism,218,25.0,11.47
+Medium Absenteeism,369,66.0,17.89

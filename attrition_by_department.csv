@@ -1,0 +1,6 @@
+department_name,total_employees,attrition_count,attrition_percentage
+Sales,225,40.0,17.78
+Engineering,172,30.0,17.44
+Finance,206,32.0,15.53
+HR,192,28.0,14.58
+Marketing,205,29.0,14.15

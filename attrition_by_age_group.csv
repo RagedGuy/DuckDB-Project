@@ -1,0 +1,6 @@
+age_group,total_employees,attrition_count,attrition_percentage
+25-34,273,39.0,14.29
+35-44,264,43.0,16.29
+45-54,291,49.0,16.84
+55+,90,15.0,16.67
+<25,82,13.0,15.85
